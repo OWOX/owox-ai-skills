@@ -13,6 +13,12 @@
       "source": "./claude/plugins/owox",
       "description": "Connects your AI assistant to OWOX Data Marts and adds skills on top of it, starting with live dashboards.",
       "category": "data"
+    },
+    {
+      "name": "dashboard-design",
+      "source": "./claude/plugins/dashboard-design",
+      "description": "A dashboard design skill: build or review a business dashboard as one HTML page where every number traces to its source. Works with any data.",
+      "category": "design"
     }
   ]
 }

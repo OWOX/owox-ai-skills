@@ -18,7 +18,18 @@ The plugin connects Claude to OWOX and adds these skills:
 | [`owox-dashboard`](claude/plugins/owox/skills/owox-dashboard/SKILL.md) | Asks up to four questions, reads your project's data model, and builds a live dashboard: scorecards, plan vs fact, trends, breakdowns, top drivers. Every chart exports to Google Sheets. Colleagues open it and refresh it with their own OWOX access. Works on any project, and tells you what to add to the project to get more. |
 | [`owox-forecast`](claude/plugins/owox/skills/owox-forecast/SKILL.md) | Asks up to four questions and builds a live unit-economics forecast: next year's revenue, new customers, CAC, operating profit and peak cash need, with levers to try another budget, CAC or margin. Every starting value is read from your Data Marts or computed from them by a stated rule, and the page marks which. When you are happy with it, offers to add those rules to your Data Marts as calculated fields. |
 
-### Install
+## Claude: `dashboard-design` plugin
+
+A [dashboard design skill](claude/plugins/dashboard-design/) that works with any data and needs no connector: truth rules (every number traced to its source, source metrics labelled apart from numbers computed in the dashboard), layout, dark and light design tokens, charts, a review checklist and a starter page.
+
+```bash
+/plugin marketplace add OWOX/owox-ai-skills
+/plugin install dashboard-design@owox
+```
+
+Or copy [`claude/plugins/dashboard-design/skills/dashboard-design`](claude/plugins/dashboard-design/skills/dashboard-design) to `~/.claude/skills/`, or zip it and upload it as a skill in claude.ai. Details in [its README](claude/plugins/dashboard-design/README.md).
+
+## Installing the `owox` plugin
 
 **Claude Code**
 

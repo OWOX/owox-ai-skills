@@ -1,0 +1,23 @@
+{
+  "name": "dashboard-design",
+  "displayName": "Dashboard design",
+  "version": "0.1.0",
+  "description": "A dashboard design skill for Claude: build or review a business dashboard as one HTML page where every number traces to its source. Truth rules, layout, dark and light design tokens, charts, a review checklist and a starter page. Works with any data; no connector needed.",
+  "author": {
+    "name": "OWOX",
+    "url": "https://www.owox.com"
+  },
+  "homepage": "https://github.com/OWOX/owox-ai-skills/tree/main/claude/plugins/dashboard-design",
+  "repository": "https://github.com/OWOX/owox-ai-skills",
+  "license": "MIT",
+  "keywords": [
+    "dashboard",
+    "dashboard design",
+    "kpi",
+    "data visualization",
+    "chart.js",
+    "report",
+    "skill"
+  ],
+  "supportUrl": "https://github.com/OWOX/owox-ai-skills/issues"
+}
